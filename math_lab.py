@@ -3,7 +3,7 @@ from math import isqrt
 
 def experiment():
     # Tiny public educational lattice; exhaustive nearest-point search.
-    target = (12, 10)
+    target = (13, 11)
     points = [(4*a+b, a+3*b) for a in range(-5,6) for b in range(-5,6)]
     nearest = min(points, key=lambda p: sum((x-y)**2 for x,y in zip(p,target)))
     n = 15
