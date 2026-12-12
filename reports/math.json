@@ -1,0 +1,16 @@
+{
+  "toy_lattice_target": [
+    13,
+    11
+  ],
+  "nearest_point_in_bounded_grid": [
+    11,
+    11
+  ],
+  "toy_integer": 15,
+  "factors": [
+    3,
+    5
+  ],
+  "scope": "Toy classical mathematics, not a quantum attack"
+}

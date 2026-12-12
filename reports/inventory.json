@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "employee-portal",
+    "algorithm": "ECC",
+    "key_bits": 256,
+    "status": "quantum-vulnerable"
+  },
+  {
+    "asset": "finance-api",
+    "algorithm": "RSA",
+    "key_bits": 2048,
+    "status": "quantum-vulnerable"
+  },
+  {
+    "asset": "internal-test",
+    "algorithm": "RSA",
+    "key_bits": 3072,
+    "status": "quantum-vulnerable"
+  }
+]

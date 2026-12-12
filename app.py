@@ -5,6 +5,11 @@ import streamlit as st
 from risk_engine import prioritize
 from advisor import advise
 
+st.markdown(
+    "**Discover cryptographic risk. "
+    "Engineer quantum-ready defenses.**"
+)
+
 st.set_page_config(page_title='AegisQuantum AI',layout='wide')
 st.title('AegisQuantum AI')
 st.caption('Synthetic cryptographic migration research | Not production security')
@@ -28,3 +33,23 @@ for name in ('math','crypto','benchmark','sensitivity'):
 if st.button('Send minimized synthetic summary to Claude'):
     try: st.write(advise(rows))
     except Exception: st.error('Advisor unavailable; check configuration privately.')
+
+benchmark_path = Path("reports/benchmark.json")
+
+if benchmark_path.exists():
+    results = json.loads(
+        benchmark_path.read_text()
+    )
+
+    timings = pd.DataFrame(
+        results["timings"]
+    ).T
+
+    st.subheader("Cryptographic Performance")
+
+    st.bar_chart(timings["median_ms"])
+
+    st.caption(
+        "Local operation cycles measured in milliseconds. "
+        "Not production TLS benchmarks."
+    )

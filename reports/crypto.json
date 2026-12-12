@@ -1,0 +1,17 @@
+{
+  "kem": {
+    "shared_secret_match": true,
+    "public_key_bytes": 1184,
+    "ciphertext_bytes": 1088
+  },
+  "signature": {
+    "valid": true,
+    "tampered_accepted": false,
+    "signature_bytes": 3309,
+    "public_key_bytes": 1952
+  },
+  "encryption": {
+    "round_trip": true,
+    "tampering_rejected": true
+  }
+}

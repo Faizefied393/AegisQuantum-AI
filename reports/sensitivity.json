@@ -1,0 +1,80 @@
+{
+  "(40, 30, 30)": [
+    {
+      "asset": "finance-api",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 100.0,
+      "priority": "HIGH"
+    },
+    {
+      "asset": "employee-portal",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 66.0,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "internal-test",
+      "algorithm": "RSA",
+      "key_bits": 3072,
+      "status": "quantum-vulnerable",
+      "score": 16.0,
+      "priority": "LOW"
+    }
+  ],
+  "(50, 20, 30)": [
+    {
+      "asset": "finance-api",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 100.0,
+      "priority": "HIGH"
+    },
+    {
+      "asset": "employee-portal",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 66.0,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "internal-test",
+      "algorithm": "RSA",
+      "key_bits": 3072,
+      "status": "quantum-vulnerable",
+      "score": 16.0,
+      "priority": "LOW"
+    }
+  ],
+  "(30, 20, 50)": [
+    {
+      "asset": "finance-api",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 100.0,
+      "priority": "HIGH"
+    },
+    {
+      "asset": "employee-portal",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 56.67,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "internal-test",
+      "algorithm": "RSA",
+      "key_bits": 3072,
+      "status": "quantum-vulnerable",
+      "score": 13.33,
+      "priority": "LOW"
+    }
+  ]
+}

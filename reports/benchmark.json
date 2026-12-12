@@ -1,0 +1,36 @@
+{
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "scope": "Local full operation cycles, not equivalent TLS handshakes or matched security levels",
+  "timings": {
+    "X25519": {
+      "trials": 100,
+      "median_ms": 0.09815449948291644,
+      "p95_ms": 0.26355800036981236
+    },
+    "ML-KEM-512": {
+      "trials": 100,
+      "median_ms": 0.09401200031788903,
+      "p95_ms": 0.10836399997060653
+    },
+    "ML-KEM-768": {
+      "trials": 100,
+      "median_ms": 0.15038650008136756,
+      "p95_ms": 0.1733979997879942
+    },
+    "ML-KEM-1024": {
+      "trials": 100,
+      "median_ms": 0.22673050034427433,
+      "p95_ms": 0.37136599985387875
+    },
+    "Ed25519": {
+      "trials": 100,
+      "median_ms": 0.10426600010760012,
+      "p95_ms": 0.1447730001018499
+    },
+    "ML-DSA-65": {
+      "trials": 100,
+      "median_ms": 6.2318804998540145,
+      "p95_ms": 6.961224999940896
+    }
+  }
+}
