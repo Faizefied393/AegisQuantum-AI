@@ -1,0 +1,1 @@
+Local synthetic research only. Do not use real private keys, customer certificates or confidential data. Do not expose the dashboard publicly. Claude receives minimized synthetic metadata only after an explicit button click. Review dependencies and AI output. No production cryptographic assurance is claimed.

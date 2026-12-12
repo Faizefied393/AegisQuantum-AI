@@ -1,0 +1,4 @@
+asset,criticality,exposure,retention_years
+finance-api,5,5,15
+employee-portal,4,4,5
+internal-test,1,1,1

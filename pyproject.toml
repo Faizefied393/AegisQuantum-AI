@@ -1,0 +1,7 @@
+[project]
+name = "aegisquantum-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = ["cryptography>=44", "pqcrypto>=0.3.4", "streamlit", "pandas", "anthropic", "python-dotenv"]
+[dependency-groups]
+dev = ["pytest", "ruff"]

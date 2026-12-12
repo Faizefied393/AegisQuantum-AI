@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+__pycache__
+docs/screenshots
