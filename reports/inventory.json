@@ -16,5 +16,17 @@
     "algorithm": "RSA",
     "key_bits": 3072,
     "status": "quantum-vulnerable"
+  },
+  {
+    "asset": "public-service",
+    "algorithm": "ECC",
+    "key_bits": 256,
+    "status": "quantum-vulnerable"
+  },
+  {
+    "asset": "research-archive",
+    "algorithm": "RSA",
+    "key_bits": 2048,
+    "status": "quantum-vulnerable"
   }
 ]

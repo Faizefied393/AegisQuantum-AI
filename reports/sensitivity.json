@@ -9,11 +9,27 @@
       "priority": "HIGH"
     },
     {
+      "asset": "public-service",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 72.0,
+      "priority": "MEDIUM"
+    },
+    {
       "asset": "employee-portal",
       "algorithm": "ECC",
       "key_bits": 256,
       "status": "quantum-vulnerable",
       "score": 66.0,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "research-archive",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 60.0,
       "priority": "MEDIUM"
     },
     {
@@ -35,11 +51,27 @@
       "priority": "HIGH"
     },
     {
+      "asset": "public-service",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 72.0,
+      "priority": "MEDIUM"
+    },
+    {
       "asset": "employee-portal",
       "algorithm": "ECC",
       "key_bits": 256,
       "status": "quantum-vulnerable",
       "score": 66.0,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "research-archive",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 64.0,
       "priority": "MEDIUM"
     },
     {
@@ -61,11 +93,27 @@
       "priority": "HIGH"
     },
     {
+      "asset": "research-archive",
+      "algorithm": "RSA",
+      "key_bits": 2048,
+      "status": "quantum-vulnerable",
+      "score": 72.0,
+      "priority": "MEDIUM"
+    },
+    {
       "asset": "employee-portal",
       "algorithm": "ECC",
       "key_bits": 256,
       "status": "quantum-vulnerable",
       "score": 56.67,
+      "priority": "MEDIUM"
+    },
+    {
+      "asset": "public-service",
+      "algorithm": "ECC",
+      "key_bits": 256,
+      "status": "quantum-vulnerable",
+      "score": 53.33,
       "priority": "MEDIUM"
     },
     {

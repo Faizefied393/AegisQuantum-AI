@@ -1,10 +1,9 @@
-
 import os
 
+from cryptography.exceptions import InvalidTag
+from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives import hashes
-from cryptography.exceptions import InvalidTag
 from pqcrypto.kem import ml_kem_768
 from pqcrypto.sign import ml_dsa_65
 
@@ -45,9 +44,7 @@ def signature_cycle():
 
     valid = verify_signature(pk, msg, sig)
 
-    tampered = verify_signature(
-        pk, b"Changed report", sig
-    )
+    tampered = verify_signature(pk, b"Changed report", sig)
 
     if not valid:
         raise RuntimeError("Original signature verification failed")
@@ -82,25 +79,17 @@ def encryption_cycle():
     nonce = os.urandom(12)
     msg = b"Synthetic confidential data"
 
-    encrypted = AESGCM(derive(a)).encrypt(
-        nonce, msg, ct
-    )
+    encrypted = AESGCM(derive(a)).encrypt(nonce, msg, ct)
 
-    decrypted = AESGCM(derive(b)).decrypt(
-        nonce, encrypted, ct
-    )
+    decrypted = AESGCM(derive(b)).decrypt(nonce, encrypted, ct)
 
     if decrypted != msg:
         raise RuntimeError("Encryption round trip failed")
 
-    tampered = encrypted[:-1] + bytes(
-        [encrypted[-1] ^ 1]
-    )
+    tampered = encrypted[:-1] + bytes([encrypted[-1] ^ 1])
 
     try:
-        AESGCM(derive(b)).decrypt(
-            nonce, tampered, ct
-        )
+        AESGCM(derive(b)).decrypt(nonce, tampered, ct)
         rejected = False
     except InvalidTag:
         rejected = True
@@ -112,4 +101,3 @@ def encryption_cycle():
         "round_trip": True,
         "tampering_rejected": rejected,
     }
-

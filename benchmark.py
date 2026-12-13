@@ -1,10 +1,9 @@
-
 import platform
 from math import ceil
 from statistics import median
 from time import perf_counter
 
-from cryptography.hazmat.primitives.asymmetric import x25519, ed25519
+from cryptography.hazmat.primitives.asymmetric import ed25519, x25519
 from pqcrypto.kem import ml_kem_512, ml_kem_768, ml_kem_1024
 from pqcrypto.sign import ml_dsa_65
 
@@ -52,7 +51,7 @@ def measure(fn, n=100):
     return {
         "trials": n,
         "median_ms": median(values),
-        "p95_ms": sorted(values)[ceil(0.95 * n) - 1]
+        "p95_ms": sorted(values)[ceil(0.95 * n) - 1],
     }
 
 
@@ -63,7 +62,7 @@ def benchmark():
         "ML-KEM-768": lambda: kem_cycle(ml_kem_768),
         "ML-KEM-1024": lambda: kem_cycle(ml_kem_1024),
         "Ed25519": classical_signature,
-        "ML-DSA-65": pqc_signature
+        "ML-DSA-65": pqc_signature,
     }
 
     return {
@@ -72,9 +71,5 @@ def benchmark():
             "Local full operation cycles, not equivalent "
             "TLS handshakes or matched security levels"
         ),
-        "timings": {
-            name: measure(fn)
-            for name, fn in operations.items()
-        }
+        "timings": {name: measure(fn) for name, fn in operations.items()},
     }
-

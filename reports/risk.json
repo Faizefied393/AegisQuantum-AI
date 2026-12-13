@@ -8,11 +8,27 @@
     "priority": "HIGH"
   },
   {
+    "asset": "public-service",
+    "algorithm": "ECC",
+    "key_bits": 256,
+    "status": "quantum-vulnerable",
+    "score": 72.0,
+    "priority": "MEDIUM"
+  },
+  {
     "asset": "employee-portal",
     "algorithm": "ECC",
     "key_bits": 256,
     "status": "quantum-vulnerable",
     "score": 66.0,
+    "priority": "MEDIUM"
+  },
+  {
+    "asset": "research-archive",
+    "algorithm": "RSA",
+    "key_bits": 2048,
+    "status": "quantum-vulnerable",
+    "score": 60.0,
     "priority": "MEDIUM"
   },
   {
